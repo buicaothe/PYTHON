@@ -22,10 +22,10 @@ URLS = {
 }
 
 def main():
-    out_dir = Path("rawdata")
+    out_dir = Path(__file__).parent / "data" / "raw"
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    # Gắn timestamp UTC vào tên file để lần chạy sau không ghi đè lần trước
+    # Dùng giờ UTC để đặt tên file, đảm bảo không ghi đè file cũ
     run_ts = datetime.now(timezone.utc).strftime("%Y%m%d_%H%MZ")
 
     for name, (url, ext) in URLS.items():
