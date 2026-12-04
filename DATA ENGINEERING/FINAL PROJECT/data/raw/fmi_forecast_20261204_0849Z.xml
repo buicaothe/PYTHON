@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <wfs:FeatureCollection
-  timeStamp="2026-11-27T07:47:56Z"
+  timeStamp="2026-12-04T08:49:06Z"
   numberReturned="50"
   numberMatched="50"
       xmlns:wfs="http://www.opengis.net/wfs/2.0"
@@ -18,9 +18,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T08:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T09:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-6.4</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.1</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -31,9 +31,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T09:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T10:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-5.4</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.8</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -44,9 +44,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T10:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T11:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-4.2</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>3.5</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -57,9 +57,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T11:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T12:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-3.2</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>3.8</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -70,9 +70,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T12:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T13:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-2.9</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>3.3</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -83,9 +83,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T13:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T14:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-3.2</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.3</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -96,9 +96,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T14:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T15:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-4.1</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.8</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -109,9 +109,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T15:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T16:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-4.8</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.6</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -122,9 +122,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T16:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T17:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-5.3</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.6</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -135,9 +135,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T17:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T18:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-5.8</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.5</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -148,9 +148,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T18:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T19:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-6.2</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.1</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -161,9 +161,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T19:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T20:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-6.6</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>0.8</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -174,9 +174,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T20:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T21:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-6.8</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>0.4</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -187,9 +187,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T21:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T22:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-7.1</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>0.2</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -200,9 +200,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T22:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-04T23:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-7.2</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>0.4</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -213,9 +213,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-27T23:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T00:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-7.4</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.1</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -226,9 +226,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T00:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T01:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-7.4</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.0</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -239,9 +239,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T01:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T02:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-7.3</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.4</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -252,9 +252,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T02:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T03:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-7.3</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.6</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -265,9 +265,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T03:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T04:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-7.3</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.5</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -278,9 +278,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T04:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T05:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-6.8</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.0</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -291,9 +291,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T05:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T06:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-5.7</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>0.7</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -304,9 +304,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T06:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T07:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-4.4</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>0.7</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -317,9 +317,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T07:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T08:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-3.1</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>0.8</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -330,9 +330,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T08:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T09:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-2.1</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.7</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -343,9 +343,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T09:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T10:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-1.5</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.6</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -356,9 +356,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T10:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T11:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-0.4</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>3.0</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -369,9 +369,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T11:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T12:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>0.6</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.5</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -382,9 +382,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T12:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T13:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>0.8</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.8</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -395,9 +395,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T13:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T14:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>0.5</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>1.8</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -408,9 +408,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T14:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T15:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-0.1</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.0</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -421,9 +421,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T15:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T16:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-0.8</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.4</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -434,9 +434,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T16:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T17:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-1.1</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.8</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -447,9 +447,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T17:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T18:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-1.4</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.9</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -460,9 +460,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T18:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T19:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-1.5</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.9</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -473,9 +473,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T19:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T20:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-1.5</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>3.0</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -486,9 +486,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T20:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T21:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-1.4</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>3.5</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -499,9 +499,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T21:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T22:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-1.2</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>4.1</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -512,9 +512,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T22:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-05T23:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-1.1</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>4.3</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -525,9 +525,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-28T23:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-06T00:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-1.0</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>4.5</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -538,9 +538,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-29T00:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-06T01:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-0.8</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>4.8</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -551,9 +551,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-29T01:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-06T02:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-0.6</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>4.9</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -564,9 +564,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-29T02:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-06T03:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-0.3</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>4.6</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -577,9 +577,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-29T03:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-06T04:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-0.4</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>4.0</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -590,9 +590,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-29T04:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-06T05:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-0.5</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>3.6</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -603,9 +603,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-29T05:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-06T06:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>-0.1</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>3.5</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -616,9 +616,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-29T06:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-06T07:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>0.5</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>3.1</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -629,9 +629,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-29T07:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-06T08:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>0.4</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.6</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -642,9 +642,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-29T08:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-06T09:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>0.3</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.5</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
@@ -655,9 +655,9 @@
                         <gml:pos>60.51410 22.26280 </gml:pos>
                     </gml:Point>
                 </BsWfs:Location>
-                <BsWfs:Time>2026-11-29T09:00:00Z</BsWfs:Time>
+                <BsWfs:Time>2026-12-06T10:00:00Z</BsWfs:Time>
                 <BsWfs:ParameterName>Temperature</BsWfs:ParameterName>
-                <BsWfs:ParameterValue>1.1</BsWfs:ParameterValue>
+                <BsWfs:ParameterValue>2.7</BsWfs:ParameterValue>
             </BsWfs:BsWfsElement>
 	</wfs:member>
 	
