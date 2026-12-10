@@ -2,7 +2,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-# Tọa độ Sân bay Turku
+# Turku airport
 LAT, LON = 60.5141, 22.2628
 
 URLS = {
@@ -25,7 +25,7 @@ def main():
     out_dir = Path(__file__).parent / "data" / "raw"
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    # Dùng giờ UTC để đặt tên file, đảm bảo không ghi đè file cũ
+    # use UTC time to name the file to ensure not overwrite existing file
     run_ts = datetime.now(timezone.utc).strftime("%Y%m%d_%H%MZ")
 
     for name, (url, ext) in URLS.items():

@@ -3,9 +3,9 @@ from pathlib import Path
 
 STATION_ID = "101065"  # Turku Airport
 
-# Khung thời gian UTC bao phủ đủ các ngày dự báo (27/11 -> 30/11)
-START_TIME = "2026-11-27T00:00:00Z"
-END_TIME = "2026-11-30T23:00:00Z"
+# UTC timeframe covers all forecasting days (05/12 -> 08/12)
+START_TIME = "2026-12-05T00:00:00Z"
+END_TIME = "2026-12-08T23:00:00Z"
 
 URL = (
     f"https://opendata.fmi.fi/wfs?service=WFS&version=2.0.0"
