@@ -12,4 +12,5 @@ if a == 0:
 else:
     print(f'{n} is not a prime number.')
 
-print('- List of numbes not divisible by n:',b)
+print('- List of numbers not divisible by n:',b)
+
