@@ -23,6 +23,9 @@ while True:
         list_arr = list(arr)
         if len(list_arr) == n:
             break
-    except:
-        set_arr = set(list_arr)
-        print('- The Runner-Up Score is:',set_arr[-2])
+        print(f'A[i] should be containe {n} numbers!')
+    except ValueError:
+        print('Not a NUMBER!!!!!')
+
+set_arr = sorted(set(list_arr))
+print('- The Runner-Up Score is:',set_arr[-2])
