@@ -1,0 +1,6 @@
+n = int(input())
+integer_list = map(int, input().split())
+t = tuple(integer_list)
+h = hash(t)
+print(t)
+print(h)
