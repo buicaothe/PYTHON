@@ -1,4 +1,4 @@
-s = 'string.Com.buCaoThe'
+s = 'string.Com.buCaoTheiiiiiiiiiiiiiiiUUUUUUUUUUUUUUUIIIIIiiiiiiii'
 
 new_s=''
 for i in s:
